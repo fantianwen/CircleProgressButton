@@ -1,3 +1,5 @@
+
+
 ## CircleProgressButton
 
 ![progressButton](https://raw.githubusercontent.com/fantianwen/MarkDown/master/commonView/progressButton1.gif)
@@ -7,8 +9,10 @@
 
 ```
  <van.tian.wen.circleprogressbutton.CircleProgressButton
+         xmlns:van="http://schemas.android.com/apk/res-auto"
          android:layout_width="72dp"
          android:layout_height="72dp"
+         van:
          van:circleColor="@android:color/holo_blue_light"
          van:progressColor="@android:color/holo_red_dark"
          van:progressWidth="2dp"
@@ -52,9 +56,3 @@ circleProgressButton.setCircleProcessListener(new CircleProgressButton.CirclePro
             }
         });
 ```
-
-
-
-
-
-
